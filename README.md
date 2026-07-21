@@ -1,2 +1,2 @@
-# Calculations
-Mathematical Formula Program Code
+# MathsCalculations
+Mathematical Program
